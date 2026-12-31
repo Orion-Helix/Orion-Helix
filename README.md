@@ -11,7 +11,7 @@
 
 [跨应用迁移](https://github.com/Orion-Helix/spa-recover/blob/main/v37/README.md) · [回放消融](https://github.com/Orion-Helix/spa-recover/blob/main/results/ablation.csv) · [模拟器记录](https://github.com/Orion-Helix/spa-recover/blob/main/results/device.csv)
 
-### [K12 Math VLM](https://github.com/Orion-Helix/k12-math-vlm) · 模型写出 `1+2=4`，是看错了图，还是算错了数？
+### [K12 Math VLM](https://github.com/Orion-Helix/k12-math-vlm) · 模型写错题，是看错了图，还是算错了数？
 
 我用原图、错图和去图对照检查模型是否依赖图像，再复算它生成的算式。在 **192 道合成题**上，混合 SFT 模型带步骤作答命中 **96 道**，程序复算同一批输出后命中 **180 道**。五组采样实验中，GRPO 和 GSPO 都没有带来稳定提升。
 
